@@ -1,0 +1,21 @@
+[
+    {
+      "document": {"title": "WFDF (ejemplo)", "version": "demo", "lang": "es"},
+      "rule_number": "TRAVEL",
+      "heading": "Viaje (pasos extra con el disco)",
+      "text": "Un 'viaje' ocurre cuando el lanzador se mueve ilegalmente su punto de pivote o toma pasos no permitidos mientras sostiene el disco. Procedimiento: anunciar 'viaje' y resolver."
+    },
+    {
+      "document": {"title": "WFDF (ejemplo)", "version": "demo", "lang": "es"},
+      "rule_number": "STALL",
+      "heading": "Conteo de stall",
+      "text": "El defensor puede iniciar un conteo de stall en intervalos regulares hasta un límite. Si el lanzador no lanza a tiempo, es 'stall-out'."
+    },
+    {
+      "document": {"title": "WFDF (ejemplo)", "version": "demo", "lang": "es"},
+      "rule_number": "PICK",
+      "heading": "Pick (obstrucción)",
+      "text": "Un pick es la obstrucción del camino de un defensor hacia su oponente por un jugador inmóvil o en movimiento. Se detiene la jugada y se reubican jugadores."
+    }
+  ]
+  
