@@ -2,7 +2,9 @@ import SourceChips from "./SourceChips";
 
 export default function MessageBubble({ role, text, answer_json, citations }) {
   const isUser = role === "user";
-  const bubble = isUser ? "bg-brand-600 text-white" : "bg-white";
+  const bubble = isUser 
+    ? "bg-brand-600 text-white dark:bg-brand-800"
+    : "bg-white dark:bg-gray-700";
   const align = isUser ? "ml-auto text-right" : "mr-auto";
   const shadow = isUser ? "shadow-md" : "shadow";
   const bodyText = text || answer_json?.answer || "";

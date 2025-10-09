@@ -121,13 +121,7 @@ export default function App() {
             Asistente UFT
           </span>
           <div className="flex gap-2">
-            <button
-              onClick={() => setDark(!dark)}
-              className="rounded-full bg-white/20 hover:bg-white/30 px-3 py-1 text-xs md:text-sm"
-              title="Toggle Dark Mode"
-            >
-              {dark ? "🌞 Claro" : "🌙 Oscuro"}
-            </button>
+            
             <button
               onClick={() => resetConversation(false)}
               className="rounded-full bg-white/10 hover:bg-white/20 px-3 py-1 text-xs md:text-sm"
