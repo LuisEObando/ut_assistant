@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Define tokens de color para `brand` en v4 */
+@theme {
+  --color-brand-50:  #ecfdfd;
+  --color-brand-100: #d1fae5;
+  --color-brand-200: #a7f3d0;
+  --color-brand-300: #6ee7b7;   /* usado por focus:ring-brand-300 */
+  --color-brand-400: #34d399;
+  --color-brand-500: #10b981;   /* color principal que usas */
+  --color-brand-600: #7DF7BC;   /* header y botones */
+  --color-brand-700: #047857;   /* hover del botón */
+  --color-brand-800: #065f46;
+  --color-brand-900: #064e3b;
+}
